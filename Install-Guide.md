@@ -1,5 +1,5 @@
 # Install Guide
-
+Follow this guide to install/run the game.
 ## Windows
 ### Installation
 #### Prerequisites:
@@ -19,3 +19,6 @@ Method 2:
 2. Open the directory in file explorer
 3. Right-click survival_shooter.py and go to `open with... >> python launcher`
 4. To exit, just close the window or press Esc
+
+##### Footnotes
+macOS & linux coming soon
